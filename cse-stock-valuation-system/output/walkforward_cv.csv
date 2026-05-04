@@ -1,0 +1,4 @@
+fold,test_qkey,test_label,n_train,n_test,model,IC,MAE,hit_rate
+1,20252,Q2 2025,279,280,ElasticNet,0.0,0.2651,0.9179
+2,20253,Q3 2025,559,280,ElasticNet,-0.0632,0.337,0.4393
+3,20254,Q4 2025,839,280,ElasticNet,0.1728,0.338,0.2679

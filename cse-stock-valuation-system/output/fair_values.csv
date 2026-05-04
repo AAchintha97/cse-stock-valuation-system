@@ -1,0 +1,291 @@
+company_name,symbol,sector,close_price,eps,nav_per_share,target_pe,target_pb,fv_pe,fv_pb,fv_blended,fv_gap_pct,undervalued,confidence
+ABANS ELECTRICALS PLC,ABAN.N0000,Consumer Durables & Apparel,1161.5,,,15.0,1.6,,,,,,low
+ABANS FINANCE PLC,AFSL.N0000,Diversified Financials,105.5,,,8.0,0.9,,,,,,low
+ACCESS ENGINEERING PLC,AEL.N0000,Capital Goods,76.9,,,14.0,1.4,,,,,,low
+ACL CABLES PLC,ACL.N0000,Capital Goods,100.0,,,14.0,1.4,,,,,,low
+ACL PLASTICS PLC,APLA.N0000,Material,148.0,,,12.0,1.2,,,,,,low
+ACME PRINTING & PACKAGING PLC,ACME.N0000,Material,6.2,,,12.0,1.2,,,,,,low
+AGALAWATTE  PLANTATIONS  PLC,AGAL.N0000,"Food, Beverage & Tobacco",54.7,,,16.0,2.0,,,,,,low
+Agarapatana Plantations PLC,AGPL.N0000,Unknown,17.4,,,14.0,1.4,,,,,,low
+AGSTAR PLC,AGST.N0000,Material,12.1,,,12.0,1.2,,,,,,low
+AGSTAR PLC,AGST.X0000,Material,12.5,,,12.0,1.2,,,,,,low
+AITKEN SPENCE HOTEL HOLDINGS PLC,AHUN.N0000,Consumer Services,97.0,,,20.0,1.8,,,,,,low
+AITKEN SPENCE PLC,SPEN.N0000,Capital Goods,138.5,,,14.0,1.4,,,,,,low
+ALLIANCE FINANCE COMPANY PLC,ALLI.N0000,Diversified Financials,351.25,,,8.0,0.9,,,,,,low
+ALPHA FIRE SERVICES PLC,AFS.N0000,Unknown,37.0,,,14.0,1.4,,,,,,low
+ALUMEX PLC,ALUM.N0000,Material,16.9,,,12.0,1.2,,,,,,low
+AMANA BANK PLC,ABL.N0000,Banks,28.8,,,5.48,0.74,,,,,,low
+AMANA TAKAFUL LIFE PLC,ATLL.N0000,Insurance,26.0,,,12.0,1.5,,,,,,low
+AMANA TAKAFUL PLC,ATL.N0000,Insurance,22.5,,,12.0,1.5,,,,,,low
+AMBEON CAPITAL PLC,TAP.N0000,Consumer Durables & Apparel,35.9,,,15.0,1.6,,,,,,low
+AMBEON HOLDINGS PLC,GREG.N0000,Consumer Durables & Apparel,162.75,,,15.0,1.6,,,,,,low
+ARPICO INSURANCE PLC,AINS.N0000,Insurance,31.5,,,12.0,1.5,,,,,,low
+ASIA ASSET FINANCE PLC,AAF.N0000,Diversified Financials,57.5,,,8.0,0.9,,,,,,low
+ASIA SIYAKA COMMODITIES LIMITED,ASIY.N0000,Diversified Financials,14.2,,,8.0,0.9,,,,,,low
+ASIAN HOTELS AND PROPERTIES PLC,AHPL.N0000,Consumer Services,55.3,,,20.0,1.8,,,,,,low
+ASIRI HOSPITAL HOLDINGS PLC,ASIR.N0000,Health Care Equipment & Services,41.0,,,22.0,3.0,,,,,,low
+ASIRI SURGICAL HOSPITAL PLC,AMSL.N0000,Health Care Equipment & Services,25.9,,,22.0,3.0,,,,,,low
+ASSOCIATED MOTOR FINANCE COMPANY PLC,AMF.N0000,Diversified Financials,57.9,,,8.0,0.9,,,,,,low
+B P P L HOLDINGS PLC,BPPL.N0000,Household & Personal Products,21.0,0.11,3.7,18.0,2.0,1.98,7.4,4.69,-77.67,False,high
+BAIRAHA FARMS PLC,BFL.N0000,"Food, Beverage & Tobacco",87.7,,,16.0,2.0,,,,,,low
+BALANGODA  PLANTATIONS  PLC,BALA.N0000,"Food, Beverage & Tobacco",66.1,,,16.0,2.0,,,,,,low
+BANSEI ROYAL RESORTS HIKKADUWA PLC,BRR.N0000,Consumer Services,21.7,,,20.0,1.8,,,,,,low
+BERUWALA RESORTS PLC,BERU.N0000,Consumer Services,3.5,,,20.0,1.8,,,,,,low
+BOGALA GRAPHITE LANKA PLC,BOGA.N0000,Material,134.25,,,12.0,1.2,,,,,,low
+BOGAWANTALAWA TEA ESTATES PLC,BOPL.N0000,"Food, Beverage & Tobacco",74.9,,,16.0,2.0,,,,,,low
+BROWN & COMPANY PLC,BRWN.N0000,Capital Goods,159.75,,,14.0,1.4,,,,,,low
+BROWNS INVESTMENTS PLC,BIL.N0000,"Food, Beverage & Tobacco",6.2,,,16.0,2.0,,,,,,low
+BUKIT DARAH PLC,BUKI.N0000,"Food, Beverage & Tobacco",942.5,,,16.0,2.0,,,,,,low
+C I C HOLDINGS PLC,CIC.N0000,Material,32.4,,,12.0,1.2,,,,,,low
+C I C HOLDINGS PLC,CIC.X0000,Material,25.4,,,12.0,1.2,,,,,,low
+C M HOLDINGS PLC,COLO.N0000,Retailing,47.2,,,16.0,1.7,,,,,,low
+C T HOLDINGS PLC,CTHR.N0000,Food & Staples Retailing,598.0,,,18.0,2.2,,,,,,low
+C T LAND DEVELOPMENT PLC,CTLD.N0000,Real Estate Management & Development,39.0,2.4,,15.01,0.92,36.02,,36.02,-7.65,False,medium_pe
+C. W. MACKIE PLC,CWM.N0000,Retailing,41.4,,,16.0,1.7,,,,,,low
+CABLE SOLUTIONS PLC,CSLK.N0000,Unknown,12.6,,,14.0,1.4,,,,,,low
+CAL FIVE YEAR CLOSED END FUND (“Units”),CALC.U0000,Unknown,12.7,,,14.0,1.4,,,,,,low
+CAL FIVE YEAR OPTIMUM FUND (“Units”),CALI.U0000,Unknown,15.7,,,14.0,1.4,,,,,,low
+CAL THREE YEAR CLOSED END FUND (“Units”),CALU.U0000,Unknown,10.1,,,14.0,1.4,,,,,,low
+CAPITAL ALLIANCE HOLDINGS PLC,CALH.N0000,Unknown,16.4,,,14.0,1.4,,,,,,low
+CAPITAL ALLIANCE PLC,CALT.N0000,Unknown,55.2,,,14.0,1.4,,,,,,low
+CARGILLS (CEYLON) PLC,CARG.N0000,Food & Staples Retailing,706.0,,,18.0,2.2,,,,,,low
+CARGILLS BANK PLC,CBNK.N0000,Unknown,8.8,,,14.0,1.4,,,,,,low
+CARGO BOAT DEVELOPMENT COMPANY PLC,CABO.N0000,Real Estate Management & Development,217.0,11.48,,15.01,0.92,172.29,,172.29,-20.6,False,medium_pe
+CARSON CUMBERBATCH PLC,CARS.N0000,"Food, Beverage & Tobacco",846.5,,,16.0,2.0,,,,,,low
+CENTRAL FINANCE COMPANY PLC,CFIN.N0000,Diversified Financials,248.5,,,8.0,0.9,,,,,,low
+CENTRAL INDUSTRIES PLC,CIND.N0000,Capital Goods,231.0,,,14.0,1.4,,,,,,low
+CEYLINCO HOLDINGS PLC,CINS.N0000,Insurance,3248.25,,,12.0,1.5,,,,,,low
+CEYLINCO HOLDINGS PLC,CINS.X0000,Insurance,1610.5,,,12.0,1.5,,,,,,low
+CEYLON BEVERAGE HOLDINGS PLC,BREW.N0000,"Food, Beverage & Tobacco",2880.5,,,16.0,2.0,,,,,,low
+CEYLON COLD STORES PLC,CCS.N0000,"Food, Beverage & Tobacco",119.0,,,16.0,2.0,,,,,,low
+CEYLON GRAIN ELEVATORS PLC,GRAN.N0000,"Food, Beverage & Tobacco",452.5,,,16.0,2.0,,,,,,low
+CEYLON GUARDIAN INVESTMENT TRUST PLC,GUAR.N0000,Diversified Financials,239.0,,,8.0,0.9,,,,,,low
+CEYLON HOSPITALS PLC,CHL.N0000,Health Care Equipment & Services,65.5,,,22.0,3.0,,,,,,low
+CEYLON HOSPITALS PLC,CHL.X0000,Health Care Equipment & Services,51.0,,,22.0,3.0,,,,,,low
+CEYLON HOTELS CORPORATION PLC,CHOT.N0000,Consumer Services,35.9,,,20.0,1.8,,,,,,low
+CEYLON INVESTMENT PLC,CINV.N0000,Diversified Financials,113.75,,,8.0,0.9,,,,,,low
+CEYLON LAND & EQUITY PLC,KZOO.N0000,Diversified Financials,10.6,,,8.0,0.9,,,,,,low
+CEYLON TEA BROKERS PLC,CTBL.N0000,Retailing,12.0,,,16.0,1.7,,,,,,low
+CEYLON TOBACCO COMPANY PLC,CTC.N0000,"Food, Beverage & Tobacco",1808.75,,,16.0,2.0,,,,,,low
+CHEMANEX PLC,CHMX.N0000,Material,169.0,,,12.0,1.2,,,,,,low
+CHEVRON LUBRICANTS  LANKA  PLC,LLUB.N0000,Energy,198.25,,,9.0,1.1,,,,,,low
+CHRISSWORLD PLC,CWL.N0000,Transportation,20.5,0.78,5.13,12.0,1.2,9.36,6.16,7.76,-62.16,False,high
+CITIZENS DEVELOPMENT BUSINESS FINANCE PLC,CDB.X0000,Diversified Financials,33.5,,,8.0,0.9,,,,,,low
+CITIZENS DEVELOPMENT BUSINESS FINANCE PLC,CDB.N0000,Diversified Financials,42.5,,,8.0,0.9,,,,,,low
+CITRUS LEISURE PLC,REEF.N0000,Consumer Services,4.2,,,20.0,1.8,,,,,,low
+Co-operative Insurance Company PLC,COOP.N0000,Unknown,4.1,,,14.0,1.4,,,,,,low
+COLOMBO CITY HOLDINGS PLC,PHAR.N0000,Real Estate Management & Development,161.0,10.16,,15.01,0.92,152.48,,152.48,-5.29,False,medium_pe
+COLOMBO DOCKYARD PLC,DOCK.N0000,Capital Goods,128.0,,,14.0,1.4,,,,,,low
+COLOMBO FORT INVESTMENTS PLC,CFI.N0000,Diversified Financials,403.75,,,8.0,0.9,,,,,,low
+COLOMBO INVESTMENT TRUST PLC,CIT.N0000,Diversified Financials,456.75,,,8.0,0.9,,,,,,low
+COLOMBO LAND AND DEVELOPMENT COMPANY PLC,CLND.N0000,Real Estate Management & Development,63.8,0.48,,15.01,0.92,7.2,,7.2,-88.71,False,medium_pe
+COMMERCIAL BANK OF CEYLON PLC,COMB.N0000,Banks,209.25,35.87,472.74,5.48,0.74,196.67,349.51,273.09,30.51,True,high
+COMMERCIAL BANK OF CEYLON PLC,COMB.X0000,Banks,192.25,35.87,472.74,5.48,0.74,196.67,349.51,273.09,42.05,True,high
+COMMERCIAL CREDIT AND FINANCE PLC,COCR.N0000,Diversified Financials,122.25,,,8.0,0.9,,,,,,low
+COMMERCIAL DEVELOPMENT COMPANY PLC,COMD.N0000,Real Estate Management & Development,323.75,35.13,371.27,15.01,0.92,527.22,341.58,434.4,34.18,True,high
+CONVENIENCE FOODS LANKA PLC,SOY.N0000,"Food, Beverage & Tobacco",2578.25,,,16.0,2.0,,,,,,low
+DANKOTUWA PORCELAIN PLC,DPL.N0000,Consumer Durables & Apparel,16.8,,,15.0,1.6,,,,,,low
+DFCC BANK PLC,DFCC.N0000,Banks,142.5,36.66,245.01,5.48,0.74,201.0,181.14,191.07,34.09,True,high
+DIALOG AXIATA PLC,DIAL.N0000,Telecommunication Services,35.0,1.27,7.36,13.0,2.5,16.51,18.4,17.46,-50.13,False,high
+DIALOG FINANCE PLC,CALF.N0000,Diversified Financials,152.25,,,8.0,0.9,,,,,,low
+DIESEL & MOTOR ENGINEERING PLC,DIMO.N0000,Retailing,1541.5,,,16.0,1.7,,,,,,low
+DIGITAL MOBILITY SOLUTIONS LANKA PLC,PKME.N0000,Unknown,152.75,,,14.0,1.4,,,,,,low
+DILMAH CEYLON TEA COMPANY PLC,CTEA.N0000,"Food, Beverage & Tobacco",1500.5,,,16.0,2.0,,,,,,low
+DIPPED PRODUCTS PLC,DIPD.N0000,Material,58.0,,,12.0,1.2,,,,,,low
+DISTILLERIES COMPANY OF SRI LANKA PLC,DIST.N0000,"Food, Beverage & Tobacco",58.8,,,16.0,2.0,,,,,,low
+DOLPHIN HOTELS PLC,STAF.N0000,Consumer Services,47.0,,,20.0,1.8,,,,,,low
+E B CREASY & COMPANY PLC,EBCR.N0000,Capital Goods,50.2,,,14.0,1.4,,,,,,low
+E M L CONSULTANTS PLC,EML.N0000,Unknown,10.5,,,14.0,1.4,,,,,,low
+EAST WEST PROPERTIES PLC,EAST.N0000,Real Estate Management & Development,62.7,0.27,,15.01,0.92,4.05,,4.05,-93.54,False,medium_pe
+EASTERN MERCHANTS PLC,EMER.N0000,Retailing,14.8,,,16.0,1.7,,,,,,low
+EDEN HOTEL LANKA PLC,EDEN.N0000,Consumer Services,11.4,,,20.0,1.8,,,,,,low
+ELPITIYA PLANTATIONS PLC,ELPL.N0000,"Food, Beverage & Tobacco",186.25,,,16.0,2.0,,,,,,low
+EQUITY TWO PLC,ETWO.N0000,Real Estate Management & Development,67.1,8.48,6.388,15.01,0.92,127.26,5.88,66.57,-0.79,False,high
+Ex-pack Corrugated Cartons PLC,PACK.N0000,Unknown,13.5,,,14.0,1.4,,,,,,low
+EXTERMINATORS PLC,EXT.N0000,Unknown,15.1,,,14.0,1.4,,,,,,low
+FIRST CAPITAL HOLDINGS PLC,CFVF.N0000,Diversified Financials,58.8,,,8.0,0.9,,,,,,low
+First Capital Treasuries PLC,FCT.N0000,Unknown,33.3,,,14.0,1.4,,,,,,low
+GALADARI HOTELS (LANKA) PLC,GHLL.N0000,Consumer Services,17.0,,,20.0,1.8,,,,,,low
+GALLE FACE CAPITAL PARTNERS PLC,WAPO.N0000,Diversified Financials,25.8,,,8.0,0.9,,,,,,low
+GESTETNER OF CEYLON PLC,GEST.N0000,Commercial & Professional Services,311.0,27.81,177.51,11.18,1.19,311.0,210.8,260.9,-16.11,False,high
+GREENTECH ENERGY PLC,MEL.N0000,Capital Goods,6.7,,,14.0,1.4,,,,,,low
+HAPUGASTENNE PLANTATIONS PLC,HAPU.N0000,"Food, Beverage & Tobacco",57.3,,,16.0,2.0,,,,,,low
+HARISCHANDRA MILLS PLC,HARI.N0000,"Food, Beverage & Tobacco",5001.0,,,16.0,2.0,,,,,,low
+HATTON NATIONAL BANK PLC,HNB.X0000,Banks,349.5,79.44,472.74,5.48,0.74,435.56,349.51,392.54,12.31,True,high
+HATTON NATIONAL BANK PLC,HNB.N0000,Banks,409.5,79.44,472.74,5.48,0.74,435.56,349.51,392.54,-4.14,False,high
+HATTON PLANTATIONS PLC,HPL.N0000,"Food, Beverage & Tobacco",25.9,,,16.0,2.0,,,,,,low
+HAYCARB PLC,HAYC.N0000,Material,133.5,,,12.0,1.2,,,,,,low
+HAYLEYS FABRIC PLC,MGT.N0000,Consumer Durables & Apparel,31.0,,,15.0,1.6,,,,,,low
+HAYLEYS FIBRE PLC,HEXP.N0000,Consumer Durables & Apparel,116.25,,,15.0,1.6,,,,,,low
+HAYLEYS LEISURE PLC,CONN.N0000,Consumer Services,31.1,,,20.0,1.8,,,,,,low
+HAYLEYS PLC,HAYL.N0000,Capital Goods,231.5,,,14.0,1.4,,,,,,low
+HELA APPAREL HOLDINGS PLC,HELA.N0000,Unknown,2.8,,,14.0,1.4,,,,,,low
+HEMAS HOLDINGS PLC,HHL.N0000,Capital Goods,32.5,,,14.0,1.4,,,,,,low
+HIKKADUWA BEACH RESORT PLC,CITH.N0000,Consumer Services,6.0,,,20.0,1.8,,,,,,low
+HNB FINANCE PLC,HNBF.N0000,Diversified Financials,9.3,,,8.0,0.9,,,,,,low
+HNB FINANCE PLC,HNBF.X0000,Diversified Financials,8.4,,,8.0,0.9,,,,,,low
+HNB LIFE PLC,HASU.N0000,Insurance,143.75,,,12.0,1.5,,,,,,low
+HORANA PLANTATIONS PLC,HOPL.N0000,"Food, Beverage & Tobacco",52.2,,,16.0,2.0,,,,,,low
+HOTEL SIGIRIYA PLC,HSIG.N0000,Consumer Services,75.0,,,20.0,1.8,,,,,,low
+HOUSING DEVELOPMENT FINANCE CORPORATION BANK OF SL,HDFC.N0000,Banks,67.4,-1.44,116.71,5.48,0.74,,86.29,86.29,28.02,True,medium_pb
+hSenid Business Solutions PLC,HBS.N0000,Unknown,25.5,,,14.0,1.4,,,,,,low
+HUNAS HOLDINGS PLC,HUNA.N0000,Consumer Services,18.0,,,20.0,1.8,,,,,,low
+HUNTER & COMPANY PLC,HUNT.N0000,Retailing,1400.0,,,16.0,1.7,,,,,,low
+HVA FOODS PLC,HVA.N0000,"Food, Beverage & Tobacco",7.4,,,16.0,2.0,,,,,,low
+INDUSTRIAL ASPHALTS (CEYLON) PLC,ASPH.N0000,Material,0.5,,,12.0,1.2,,,,,,low
+INSUREME INSURANCE BROKERS PLC,INME.N0000,Unknown,1797.5,,,14.0,1.4,,,,,,low
+JANASHAKTHI FINANCE PLC,BFN.N0000,Diversified Financials,39.1,,,8.0,0.9,,,,,,low
+JANASHAKTHI INSURANCE PLC,JINS.N0000,Insurance,50.0,,,12.0,1.5,,,,,,low
+JANASHAKTHI LIMITED,JXG.N0000,Unknown,13.3,,,14.0,1.4,,,,,,low
+JAT HOLDINGS PLC,JAT.N0000,Material,41.5,,,12.0,1.2,,,,,,low
+JETWING SYMPHONY PLC,JETS.N0000,Consumer Services,14.8,,,20.0,1.8,,,,,,low
+JF PACKAGING PLC,JFP.N0000,Unknown,16.6,,,14.0,1.4,,,,,,low
+JOHN KEELLS HOLDINGS PLC,JKH.N0000,Capital Goods,20.4,,,14.0,1.4,,,,,,low
+JOHN KEELLS HOTELS PLC,KHL.N0000,Consumer Services,17.4,,,20.0,1.8,,,,,,low
+JOHN KEELLS PLC,JKL.N0000,Retailing,84.7,,,16.0,1.7,,,,,,low
+KAHAWATTE  PLANTATIONS  PLC,KAHA.N0000,"Food, Beverage & Tobacco",20.1,,,16.0,2.0,,,,,,low
+KAPRUKA HOLDINGS PLC,KPHL.N0000,Unknown,26.8,,,14.0,1.4,,,,,,low
+KEELLS FOOD PRODUCTS PLC,KFP.N0000,"Food, Beverage & Tobacco",168.0,,,16.0,2.0,,,,,,low
+KEGALLE  PLANTATIONS  PLC,KGAL.N0000,"Food, Beverage & Tobacco",164.0,,,16.0,2.0,,,,,,low
+KELANI CABLES PLC,KCAB.N0000,Capital Goods,118.75,,,14.0,1.4,,,,,,low
+KELANI TYRES PLC,TYRE.N0000,Automobiles & Components,88.3,6.7,,14.0,1.3,93.8,,93.8,6.23,True,medium_pe
+KELANI VALLEY PLANTATIONS PLC,KVAL.N0000,"Food, Beverage & Tobacco",89.8,,,16.0,2.0,,,,,,low
+KERNER HAUS GLOBAL SOLUTIONS PLC,CPRT.N0000,Commercial & Professional Services,40.8,-14.53,299.95,11.18,1.19,,356.19,356.19,773.03,True,medium_pb
+KOTAGALA PLANTATIONS PLC,KOTA.N0000,"Food, Beverage & Tobacco",10.0,,,16.0,2.0,,,,,,low
+L O L C HOLDINGS PLC,LOLC.N0000,Diversified Financials,561.75,,,8.0,0.9,,,,,,low
+L V L ENERGY FUND PLC,LVEF.N0000,Utilities,8.3,0.83,,13.0,3.05,10.79,,10.79,30.01,True,medium_pe
+LAKE HOUSE PRINTERS & PUBLISHERS PLC,LPRT.N0000,Commercial & Professional Services,718.0,21.07,357.85,11.18,1.19,235.63,424.95,330.29,-54.0,False,high
+LANKA ALUMINIUM INDUSTRIES PLC,LALU.N0000,Material,44.9,,,12.0,1.2,,,,,,low
+LANKA ASHOK LEYLAND PLC,ASHO.N0000,Capital Goods,3197.25,,,14.0,1.4,,,,,,low
+LANKA CERAMIC PLC,CERA.N0000,Capital Goods,181.25,,,14.0,1.4,,,,,,low
+LANKA CREDIT AND BUSINESS FINANCE PLC,LCBF.N0000,Unknown,7.7,,,14.0,1.4,,,,,,low
+LANKA IOC PLC,LIOC.N0000,Energy,142.75,20.94,,9.0,1.1,188.46,,188.46,32.02,True,medium_pe
+LANKA MILK FOODS (CWE) PLC,LMF.N0000,"Food, Beverage & Tobacco",89.7,,,16.0,2.0,,,,,,low
+LANKA REALTY INVESTMENTS PLC,ASCO.N0000,Real Estate Management & Development,46.1,-0.45,,15.01,0.92,,,,,,low
+LANKA TILES PLC,TILE.N0000,Capital Goods,46.2,,,14.0,1.4,,,,,,low
+LANKA VENTURES PLC,LVEN.N0000,Diversified Financials,60.1,,,8.0,0.9,,,,,,low
+LANKA WALLTILE PLC,LWL.N0000,Capital Goods,48.9,,,14.0,1.4,,,,,,low
+LANKEM CEYLON PLC,LCEY.N0000,Capital Goods,41.3,,,14.0,1.4,,,,,,low
+LANKEM DEVELOPMENTS PLC,LDEV.N0000,"Food, Beverage & Tobacco",19.6,,,16.0,2.0,,,,,,low
+LAUGFS GAS PLC,LGL.N0000,Energy,60.8,-2.62,53.66,9.0,1.1,,59.03,59.03,-2.92,False,medium_pb
+LAUGFS GAS PLC,LGL.X0000,Energy,45.9,-2.62,53.66,9.0,1.1,,59.03,59.03,28.6,True,medium_pb
+LAUGFS POWER PLC,LPL.X0000,Utilities,9.2,1.58,,13.0,3.05,20.54,,20.54,123.27,True,medium_pe
+LAUGFS POWER PLC,LPL.N0000,Utilities,11.5,1.58,,13.0,3.05,20.54,,20.54,78.62,True,medium_pe
+LAXAPANA PLC,LITE.N0000,Capital Goods,40.3,,,14.0,1.4,,,,,,low
+LB FINANCE PLC,LFIN.N0000,Diversified Financials,153.5,,,8.0,0.9,,,,,,low
+LEE HEDGES PLC,SHAW.N0000,Real Estate Management & Development,220.75,15.58,239.94,15.01,0.92,233.82,220.75,227.28,2.96,True,high
+LION BREWERY (CEYLON) PLC,LION.N0000,"Food, Beverage & Tobacco",1836.25,,,16.0,2.0,,,,,,low
+LOLC FINANCE PLC,LOFC.N0000,Diversified Financials,5.5,,,8.0,0.9,,,,,,low
+LOLC GENERAL INSURANCE PLC,LGIL.N0000,Unknown,7.8,,,14.0,1.4,,,,,,low
+LOTUS HYDRO POWER PLC,HPFL.N0000,Utilities,14.1,0.96,6.39,13.0,3.05,12.48,19.49,15.98,13.36,True,high
+LUMINEX PLC,LUMX.N0000,Unknown,10.4,,,14.0,1.4,,,,,,low
+MADULSIMA  PLANTATIONS  PLC,MADU.N0000,"Food, Beverage & Tobacco",12.3,,,16.0,2.0,,,,,,low
+MAHARAJA FOODS PLC,MFPE.N0000,"Food, Beverage & Tobacco",17.4,,,16.0,2.0,,,,,,low
+MAHAWELI COCONUT PLANTATIONS PLC,MCPL.N0000,"Food, Beverage & Tobacco",52.0,,,16.0,2.0,,,,,,low
+MAHAWELI REACH HOTELS PLC,MRH.N0000,Consumer Services,17.6,,,20.0,1.8,,,,,,low
+MALWATTE VALLEY PLANTATION PLC,MAL.N0000,"Food, Beverage & Tobacco",58.0,,,16.0,2.0,,,,,,low
+MALWATTE VALLEY PLANTATION PLC,MAL.X0000,"Food, Beverage & Tobacco",42.9,,,16.0,2.0,,,,,,low
+MARAWILA  RESORTS  PLC,MARA.N0000,Consumer Services,6.0,,,20.0,1.8,,,,,,low
+MASKELIYA PLANTATIONS PLC,MASK.N0000,"Food, Beverage & Tobacco",71.7,,,16.0,2.0,,,,,,low
+MELSTACORP PLC,MELS.N0000,"Food, Beverage & Tobacco",183.0,,,16.0,2.0,,,,,,low
+MERCANTILE INVESTMENTS AND FINANCE PLC,MERC.N0000,Diversified Financials,29.0,,,8.0,0.9,,,,,,low
+MERCANTILE SHIPPING COMPANY PLC,MSL.N0000,Transportation,200.5,-0.37,27.04,12.0,1.2,,32.45,32.45,-83.82,False,medium_pb
+MERCHANT BANK OF SRI LANKA & FINANCE PLC,MBSL.N0000,Diversified Financials,12.8,,,8.0,0.9,,,,,,low
+MILLENNIUM HOUSING DEVELOPERS PLC,MHDL.N0000,Real Estate Management & Development,10.3,0.07,,15.01,0.92,1.05,,1.05,-89.8,False,medium_pe
+MULLER & PHIPPS (CEYLON) PLC,MULL.N0000,Health Care Equipment & Services,2.2,,,22.0,3.0,,,,,,low
+MYLAND DEVELOPMENTS PLC,MDL.N0000,Unknown,26.2,,,14.0,1.4,,,,,,low
+NAMUNUKULA PLANTATIONS PLC,NAMU.N0000,"Food, Beverage & Tobacco",76.5,,,16.0,2.0,,,,,,low
+NATIONAL DEVELOPMENT BANK PLC,NDB.N0000,Banks,112.25,25.9,201.51,5.48,0.74,142.01,148.98,145.5,29.62,True,high
+NATIONS TRUST BANK PLC,NTB.X0000,Banks,419.0,56.62,283.97,5.48,0.74,310.44,209.95,260.2,-37.9,False,high
+NATIONS TRUST BANK PLC,NTB.N0000,Banks,314.75,56.62,283.97,5.48,0.74,310.44,209.95,260.2,-17.33,False,high
+NAWALOKA HOSPITALS PLC,NHL.N0000,Health Care Equipment & Services,13.8,,,22.0,3.0,,,,,,low
+ODEL PLC,ODEL.N0000,Retailing,12.5,,,16.0,1.7,,,,,,low
+OFFICE EQUIPMENT PLC,OFEQ.N0000,Capital Goods,536.25,,,14.0,1.4,,,,,,low
+ON'ALLY HOLDINGS PLC,ONAL.N0000,Real Estate Management & Development,42.5,5.5,38.24,15.01,0.92,82.54,35.18,58.86,38.5,True,high
+OVERSEAS REALTY (CEYLON) PLC,OSEA.N0000,Real Estate Management & Development,47.0,6.94,52.96,15.01,0.92,104.15,48.72,76.44,62.64,True,high
+PALM GARDEN HOTELS PLC,PALM.N0000,Consumer Services,58.4,,,20.0,1.8,,,,,,low
+PAN ASIA BANKING CORPORATION PLC,PABC.N0000,Banks,53.6,9.05,68.67,5.48,0.74,49.62,50.77,50.2,-6.35,False,high
+PANASIAN POWER PLC,PAP.N0000,Utilities,19.7,0.28,,13.0,3.05,3.64,,3.64,-81.52,False,medium_pe
+PARAGON CEYLON PLC,PARA.N0000,Commercial & Professional Services,577.0,-0.6,,11.18,1.19,,,,,,low
+PEGASUS HOTELS OF CEYLON PLC,PEG.N0000,Consumer Services,39.5,,,20.0,1.8,,,,,,low
+PEOPLE'S INSURANCE PLC,PINS.N0000,Insurance,30.7,,,12.0,1.5,,,,,,low
+PEOPLE'S LEASING & FINANCE PLC,PLC.N0000,Diversified Financials,23.9,,,8.0,0.9,,,,,,low
+PGP GLASS CEYLON PLC,GLAS.N0000,Material,57.0,,,12.0,1.2,,,,,,low
+PMF FINANCE PLC,PMB.N0000,Diversified Financials,13.2,,,8.0,0.9,,,,,,low
+PRIME LANDS RESIDENCIES PLC,PLR.N0000,Real Estate Management & Development,47.5,1.31,10.6,15.01,0.92,19.66,9.75,14.71,-69.04,False,high
+PRINTCARE PLC,CARE.N0000,Commercial & Professional Services,49.0,8.74,78.65,11.18,1.19,97.74,93.4,95.57,95.04,True,high
+R I L PROPERTY PLC,RIL.N0000,Retailing,27.8,,,16.0,1.7,,,,,,low
+RADIANT GEMS INTERNATIONAL PLC,RGEM.N0000,Consumer Durables & Apparel,151.75,,,15.0,1.6,,,,,,low
+RAIGAM WAYAMBA SALTERNS PLC,RWSL.N0000,"Food, Beverage & Tobacco",21.1,,,16.0,2.0,,,,,,low
+RAMBODA FALLS PLC,RFL.N0000,Consumer Services,35.2,,,20.0,1.8,,,,,,low
+RENUKA AGRI FOODS PLC,RAL.N0000,"Food, Beverage & Tobacco",13.7,,,16.0,2.0,,,,,,low
+RENUKA CITY HOTELS PLC.,RENU.N0000,Consumer Services,850.0,,,20.0,1.8,,,,,,low
+RENUKA FOODS PLC,COCO.X0000,"Food, Beverage & Tobacco",26.4,,,16.0,2.0,,,,,,low
+RENUKA FOODS PLC,COCO.N0000,"Food, Beverage & Tobacco",29.5,,,16.0,2.0,,,,,,low
+RENUKA HOLDINGS PLC,RHL.N0000,Capital Goods,53.0,,,14.0,1.4,,,,,,low
+RENUKA HOLDINGS PLC,RHL.X0000,Capital Goods,40.0,,,14.0,1.4,,,,,,low
+RESUS ENERGY PLC,HPWR.N0000,Utilities,10.1,2.49,28.69,13.0,3.05,32.37,87.5,59.93,493.42,True,high
+RICHARD PIERIS AND COMPANY PLC,RICH.N0000,Capital Goods,35.0,,,14.0,1.4,,,,,,low
+RICHARD PIERIS EXPORTS PLC,REXP.N0000,Material,380.0,,,12.0,1.2,,,,,,low
+ROYAL CERAMICS LANKA PLC,RCL.N0000,Capital Goods,47.0,,,14.0,1.4,,,,,,low
+ROYAL PALMS BEACH HOTELS PLC,RPBH.N0000,Consumer Services,56.3,,,20.0,1.8,,,,,,low
+SAMPATH BANK PLC,SAMP.N0000,Banks,148.75,25.76,152.53,5.48,0.74,141.24,112.77,127.01,-14.62,False,high
+SAMSON INTERNATIONAL PLC,SIL.N0000,Material,490.0,,,12.0,1.2,,,,,,low
+SANASA DEVELOPMENT BANK PLC,SDB.N0000,Banks,57.1,2.9,,5.48,0.74,15.9,,15.9,-72.15,False,medium_pe
+SARVODAYA DEVELOPMENT FINANCE PLC,SDF.N0000,Unknown,39.9,,,14.0,1.4,,,,,,low
+SATHOSA MOTORS PLC,SMOT.N0000,Retailing,1182.75,,,16.0,1.7,,,,,,low
+SENKADAGALA FINANCE COMPANY PLC,SFCL.N0000,Diversified Financials,451.25,,,8.0,0.9,,,,,,low
+SERENDIB HOTELS PLC,SHOT.X0000,Consumer Services,13.5,,,20.0,1.8,,,,,,low
+SERENDIB HOTELS PLC,SHOT.N0000,Consumer Services,17.7,,,20.0,1.8,,,,,,low
+SERENDIB LAND PLC,SLND.N0000,Real Estate Management & Development,2023.25,33.68,,15.01,0.92,505.46,,505.46,-75.02,False,medium_pe
+SEYLAN BANK PLC,SEYB.N0000,Banks,103.0,19.05,128.87,5.48,0.74,104.45,95.28,99.86,-3.04,False,high
+SEYLAN BANK PLC,SEYB.X0000,Banks,72.8,19.05,128.87,5.48,0.74,104.45,95.28,99.86,37.18,True,high
+SEYLAN DEVELOPMENTS PLC,CSD.N0000,Real Estate Management & Development,27.3,2.2,40.6,15.01,0.92,33.02,37.35,35.18,28.88,True,high
+SIERRA CABLES PLC,SIRA.N0000,Capital Goods,31.1,,,14.0,1.4,,,,,,low
+SIGIRIYA VILLAGE HOTELS PLC,SIGV.N0000,Consumer Services,14.3,,,20.0,1.8,,,,,,low
+SINGER (SRI LANKA) PLC,SINS.N0000,Retailing,86.7,,,16.0,1.7,,,,,,low
+SINGER FINANCE LANKA PLC,SFIN.N0000,Diversified Financials,50.0,,,8.0,0.9,,,,,,low
+SINGHE HOSPITALS PLC,SINH.N0000,Health Care Equipment & Services,23.0,,,22.0,3.0,,,,,,low
+SMB FINANCE PLC,SEMB.N0000,Diversified Financials,0.8,,,8.0,0.9,,,,,,low
+SMB FINANCE PLC,SEMB.X0000,Diversified Financials,0.2,,,8.0,0.9,,,,,,low
+SOFTLOGIC CAPITAL PLC,SCAP.N0000,Insurance,16.0,,,12.0,1.5,,,,,,low
+SOFTLOGIC FINANCE PLC,CRL.N0000,Diversified Financials,7.4,,,8.0,0.9,,,,,,low
+SOFTLOGIC HOLDINGS PLC,SHL.N0000,Capital Goods,16.1,,,14.0,1.4,,,,,,low
+SOFTLOGIC LIFE INSURANCE PLC,AAIC.N0000,Insurance,92.9,,,12.0,1.5,,,,,,low
+SRI LANKA TELECOM PLC,SLTL.N0000,Telecommunication Services,86.1,1.17,,13.0,2.5,15.21,,15.21,-82.33,False,medium_pe
+SUNSHINE HOLDINGS PLC,SUN.N0000,"Food, Beverage & Tobacco",32.2,,,16.0,2.0,,,,,,low
+SWISSTEK (CEYLON) PLC,PARQ.N0000,Material,80.5,,,12.0,1.2,,,,,,low
+TAL LANKA HOTELS PLC,TAJ.N0000,Consumer Services,36.0,,,20.0,1.8,,,,,,low
+TALAWAKELLE TEA ESTATES PLC,TPL.N0000,"Food, Beverage & Tobacco",144.25,,,16.0,2.0,,,,,,low
+TANGERINE BEACH HOTELS PLC,TANG.N0000,Consumer Services,113.5,,,20.0,1.8,,,,,,low
+TEA SMALLHOLDER FACTORIES PLC,TSML.N0000,"Food, Beverage & Tobacco",43.0,,,16.0,2.0,,,,,,low
+TEEJAY LANKA PLC,TJL.N0000,Consumer Durables & Apparel,31.3,,,15.0,1.6,,,,,,low
+TESS AGRO PLC,TESS.X0000,Food & Staples Retailing,1.5,,,18.0,2.2,,,,,,low
+TESS AGRO PLC,TESS.N0000,Food & Staples Retailing,2.1,,,18.0,2.2,,,,,,low
+THE AUTODROME PLC,AUTO.N0000,Retailing,338.5,,,16.0,1.7,,,,,,low
+THE COLOMBO FORT LAND AND BUILDING PLC,CFLB.N0000,Capital Goods,73.9,,,14.0,1.4,,,,,,low
+THE FORTRESS RESORTS PLC,RHTL.N0000,Consumer Services,25.2,,,20.0,1.8,,,,,,low
+THE KANDY HOTELS COMPANY (1938) PLC,KHC.N0000,Consumer Services,15.8,,,20.0,1.8,,,,,,low
+THE KINGSBURY PLC,SERV.N0000,Consumer Services,15.9,,,20.0,1.8,,,,,,low
+THE LANKA HOSPITALS CORPORATION PLC,LHCL.N0000,Health Care Equipment & Services,105.25,,,22.0,3.0,,,,,,low
+THE NUWARA ELIYA HOTELS COMPANY PLC,NEH.N0000,Consumer Services,4508.5,,,20.0,1.8,,,,,,low
+THREE ACRE FARMS PLC,TAFL.N0000,"Food, Beverage & Tobacco",671.25,,,16.0,2.0,,,,,,low
+TOKYO CEMENT COMPANY (LANKA) PLC,TKYO.N0000,Material,94.5,,,12.0,1.2,,,,,,low
+TOKYO CEMENT COMPANY (LANKA) PLC,TKYO.X0000,Material,76.7,,,12.0,1.2,,,,,,low
+TRANS ASIA HOTELS PLC,TRAN.N0000,Consumer Services,50.0,,,20.0,1.8,,,,,,low
+UB FINANCE PLC,UBF.N0000,Unknown,2.9,,,14.0,1.4,,,,,,low
+UDAPUSSELLAWA  PLANTATIONS PLC,UDPL.N0000,"Food, Beverage & Tobacco",157.25,,,16.0,2.0,,,,,,low
+UNION ASSURANCE PLC,UAL.N0000,Insurance,75.6,,,12.0,1.5,,,,,,low
+UNION BANK OF COLOMBO PLC,UBC.N0000,Banks,13.9,0.6,18.8,5.48,0.74,3.29,13.9,8.59,-38.17,False,high
+UNION CHEMICALS LANKA PLC,UCAR.N0000,Material,1750.5,,,12.0,1.2,,,,,,low
+UNITED MOTORS LANKA PLC,UML.N0000,Retailing,33.4,,,16.0,1.7,,,,,,low
+VALLIBEL FINANCE PLC,VFIN.N0000,Diversified Financials,96.5,,,8.0,0.9,,,,,,low
+VALLIBEL ONE PLC,VONE.N0000,Capital Goods,100.5,,,14.0,1.4,,,,,,low
+VALLIBEL POWER ERATHNA PLC,VPEL.N0000,Utilities,15.5,1.37,,13.0,3.05,17.81,,17.81,14.91,True,medium_pe
+VIDULLANKA PLC,VLL.X0000,Utilities,19.5,0.72,3.55,13.0,3.05,9.36,10.83,10.09,-48.24,False,high
+VIDULLANKA PLC,VLL.N0000,Utilities,23.3,0.72,3.55,13.0,3.05,9.36,10.83,10.09,-56.68,False,high
+WASKADUWA BEACH RESORT PLC,CITW.N0000,Consumer Services,1.9,,,20.0,1.8,,,,,,low
+WATAWALA  PLANTATIONS  PLC,WATA.N0000,"Food, Beverage & Tobacco",50.4,,,16.0,2.0,,,,,,low
+WEALTHTRUST SECURITIES PLC,WLTH.N0000,Unknown,13.6,,,14.0,1.4,,,,,,low
+WINDFORCE PLC,WIND.N0000,Utilities,48.4,1.8,15.87,13.0,3.05,23.4,48.4,35.9,-25.83,False,high
+YORK ARCADE HOLDINGS PLC,YORK.N0000,Real Estate Management & Development,14.7,2.38,,15.01,0.92,35.72,,35.72,142.98,True,medium_pe

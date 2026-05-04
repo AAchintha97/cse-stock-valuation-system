@@ -1,0 +1,291 @@
+company_name,symbol,sector,close_price,model_used,inference_mode,predicted_return_pct,target_price_12m
+ABANS ELECTRICALS PLC,ABAN.N0000,Consumer Durables & Apparel,1161.5,ElasticNet,model,0.18,1163.64
+ABANS FINANCE PLC,AFSL.N0000,Diversified Financials,105.5,ElasticNet,model,0.18,105.69
+ACCESS ENGINEERING PLC,AEL.N0000,Capital Goods,76.9,ElasticNet,model,0.18,77.04
+ACL CABLES PLC,ACL.N0000,Capital Goods,100.0,ElasticNet,model,0.18,100.18
+ACL PLASTICS PLC,APLA.N0000,Material,148.0,ElasticNet,model,0.18,148.27
+ACME PRINTING & PACKAGING PLC,ACME.N0000,Material,6.2,ElasticNet,model,0.18,6.21
+AGALAWATTE  PLANTATIONS  PLC,AGAL.N0000,"Food, Beverage & Tobacco",54.7,ElasticNet,model,0.18,54.8
+Agarapatana Plantations PLC,AGPL.N0000,Unknown,17.4,ElasticNet,model,0.18,17.43
+AGSTAR PLC,AGST.N0000,Material,12.1,ElasticNet,model,0.18,12.12
+AGSTAR PLC,AGST.X0000,Material,12.5,ElasticNet,model,0.18,12.52
+AITKEN SPENCE HOTEL HOLDINGS PLC,AHUN.N0000,Consumer Services,97.0,ElasticNet,model,0.18,97.18
+AITKEN SPENCE PLC,SPEN.N0000,Capital Goods,138.5,ElasticNet,model,0.18,138.76
+ALLIANCE FINANCE COMPANY PLC,ALLI.N0000,Diversified Financials,351.25,ElasticNet,model,0.18,351.9
+ALPHA FIRE SERVICES PLC,AFS.N0000,Unknown,37.0,ElasticNet,model,0.18,37.07
+ALUMEX PLC,ALUM.N0000,Material,16.9,ElasticNet,model,0.18,16.93
+AMANA BANK PLC,ABL.N0000,Banks,28.8,ElasticNet,model,0.18,28.85
+AMANA TAKAFUL LIFE PLC,ATLL.N0000,Insurance,26.0,ElasticNet,model,0.18,26.05
+AMANA TAKAFUL PLC,ATL.N0000,Insurance,22.5,ElasticNet,model,0.18,22.54
+AMBEON CAPITAL PLC,TAP.N0000,Consumer Durables & Apparel,35.9,ElasticNet,model,0.18,35.97
+AMBEON HOLDINGS PLC,GREG.N0000,Consumer Durables & Apparel,162.75,ElasticNet,model,0.18,163.05
+ARPICO INSURANCE PLC,AINS.N0000,Insurance,31.5,ElasticNet,model,0.18,31.56
+ASIA ASSET FINANCE PLC,AAF.N0000,Diversified Financials,57.5,ElasticNet,model,0.18,57.61
+ASIA SIYAKA COMMODITIES LIMITED,ASIY.N0000,Diversified Financials,14.2,ElasticNet,model,0.18,14.23
+ASIAN HOTELS AND PROPERTIES PLC,AHPL.N0000,Consumer Services,55.3,ElasticNet,model,0.18,55.4
+ASIRI HOSPITAL HOLDINGS PLC,ASIR.N0000,Health Care Equipment & Services,41.0,ElasticNet,model,0.18,41.08
+ASIRI SURGICAL HOSPITAL PLC,AMSL.N0000,Health Care Equipment & Services,25.9,ElasticNet,model,0.18,25.95
+ASSOCIATED MOTOR FINANCE COMPANY PLC,AMF.N0000,Diversified Financials,57.9,ElasticNet,model,0.18,58.01
+B P P L HOLDINGS PLC,BPPL.N0000,Household & Personal Products,21.0,ElasticNet,model,0.18,21.04
+BAIRAHA FARMS PLC,BFL.N0000,"Food, Beverage & Tobacco",87.7,ElasticNet,model,0.18,87.86
+BALANGODA  PLANTATIONS  PLC,BALA.N0000,"Food, Beverage & Tobacco",66.1,ElasticNet,model,0.18,66.22
+BANSEI ROYAL RESORTS HIKKADUWA PLC,BRR.N0000,Consumer Services,21.7,ElasticNet,model,0.18,21.74
+BERUWALA RESORTS PLC,BERU.N0000,Consumer Services,3.5,ElasticNet,model,0.18,3.51
+BOGALA GRAPHITE LANKA PLC,BOGA.N0000,Material,134.25,ElasticNet,model,0.18,134.5
+BOGAWANTALAWA TEA ESTATES PLC,BOPL.N0000,"Food, Beverage & Tobacco",74.9,ElasticNet,model,0.18,75.04
+BROWN & COMPANY PLC,BRWN.N0000,Capital Goods,159.75,ElasticNet,model,0.18,160.04
+BROWNS INVESTMENTS PLC,BIL.N0000,"Food, Beverage & Tobacco",6.2,ElasticNet,model,0.18,6.21
+BUKIT DARAH PLC,BUKI.N0000,"Food, Beverage & Tobacco",942.5,ElasticNet,model,0.18,944.24
+C I C HOLDINGS PLC,CIC.N0000,Material,32.4,ElasticNet,model,0.18,32.46
+C I C HOLDINGS PLC,CIC.X0000,Material,25.4,ElasticNet,model,0.18,25.45
+C M HOLDINGS PLC,COLO.N0000,Retailing,47.2,ElasticNet,model,0.18,47.29
+C T HOLDINGS PLC,CTHR.N0000,Food & Staples Retailing,598.0,ElasticNet,model,0.18,599.1
+C T LAND DEVELOPMENT PLC,CTLD.N0000,Real Estate Management & Development,39.0,ElasticNet,model,0.18,39.07
+C. W. MACKIE PLC,CWM.N0000,Retailing,41.4,ElasticNet,model,0.18,41.48
+CABLE SOLUTIONS PLC,CSLK.N0000,Unknown,12.6,ElasticNet,model,0.18,12.62
+CAL FIVE YEAR CLOSED END FUND (“Units”),CALC.U0000,Unknown,12.7,ElasticNet,model,0.18,12.72
+CAL FIVE YEAR OPTIMUM FUND (“Units”),CALI.U0000,Unknown,15.7,ElasticNet,model,0.18,15.73
+CAL THREE YEAR CLOSED END FUND (“Units”),CALU.U0000,Unknown,10.1,ElasticNet,model,0.18,10.12
+CAPITAL ALLIANCE HOLDINGS PLC,CALH.N0000,Unknown,16.4,ElasticNet,model,0.18,16.43
+CAPITAL ALLIANCE PLC,CALT.N0000,Unknown,55.2,ElasticNet,model,0.18,55.3
+CARGILLS (CEYLON) PLC,CARG.N0000,Food & Staples Retailing,706.0,ElasticNet,model,0.18,707.3
+CARGILLS BANK PLC,CBNK.N0000,Unknown,8.8,ElasticNet,model,0.18,8.82
+CARGO BOAT DEVELOPMENT COMPANY PLC,CABO.N0000,Real Estate Management & Development,217.0,ElasticNet,model,0.18,217.4
+CARSON CUMBERBATCH PLC,CARS.N0000,"Food, Beverage & Tobacco",846.5,ElasticNet,model,0.18,848.06
+CENTRAL FINANCE COMPANY PLC,CFIN.N0000,Diversified Financials,248.5,ElasticNet,model,0.18,248.96
+CENTRAL INDUSTRIES PLC,CIND.N0000,Capital Goods,231.0,ElasticNet,model,0.18,231.43
+CEYLINCO HOLDINGS PLC,CINS.N0000,Insurance,3248.25,ElasticNet,model,0.18,3254.24
+CEYLINCO HOLDINGS PLC,CINS.X0000,Insurance,1610.5,ElasticNet,model,0.18,1613.47
+CEYLON BEVERAGE HOLDINGS PLC,BREW.N0000,"Food, Beverage & Tobacco",2880.5,ElasticNet,model,0.18,2885.81
+CEYLON COLD STORES PLC,CCS.N0000,"Food, Beverage & Tobacco",119.0,ElasticNet,model,0.18,119.22
+CEYLON GRAIN ELEVATORS PLC,GRAN.N0000,"Food, Beverage & Tobacco",452.5,ElasticNet,model,0.18,453.33
+CEYLON GUARDIAN INVESTMENT TRUST PLC,GUAR.N0000,Diversified Financials,239.0,ElasticNet,model,0.18,239.44
+CEYLON HOSPITALS PLC,CHL.N0000,Health Care Equipment & Services,65.5,ElasticNet,model,0.18,65.62
+CEYLON HOSPITALS PLC,CHL.X0000,Health Care Equipment & Services,51.0,ElasticNet,model,0.18,51.09
+CEYLON HOTELS CORPORATION PLC,CHOT.N0000,Consumer Services,35.9,ElasticNet,model,0.18,35.97
+CEYLON INVESTMENT PLC,CINV.N0000,Diversified Financials,113.75,ElasticNet,model,0.18,113.96
+CEYLON LAND & EQUITY PLC,KZOO.N0000,Diversified Financials,10.6,ElasticNet,model,0.18,10.62
+CEYLON TEA BROKERS PLC,CTBL.N0000,Retailing,12.0,ElasticNet,model,0.18,12.02
+CEYLON TOBACCO COMPANY PLC,CTC.N0000,"Food, Beverage & Tobacco",1808.75,ElasticNet,model,0.18,1812.08
+CHEMANEX PLC,CHMX.N0000,Material,169.0,ElasticNet,model,0.18,169.31
+CHEVRON LUBRICANTS  LANKA  PLC,LLUB.N0000,Energy,198.25,ElasticNet,model,0.18,198.62
+CHRISSWORLD PLC,CWL.N0000,Transportation,20.5,ElasticNet,model,0.18,20.54
+CITIZENS DEVELOPMENT BUSINESS FINANCE PLC,CDB.X0000,Diversified Financials,33.5,ElasticNet,model,0.18,33.56
+CITIZENS DEVELOPMENT BUSINESS FINANCE PLC,CDB.N0000,Diversified Financials,42.5,ElasticNet,model,0.18,42.58
+CITRUS LEISURE PLC,REEF.N0000,Consumer Services,4.2,ElasticNet,model,0.18,4.21
+Co-operative Insurance Company PLC,COOP.N0000,Unknown,4.1,ElasticNet,model,0.18,4.11
+COLOMBO CITY HOLDINGS PLC,PHAR.N0000,Real Estate Management & Development,161.0,ElasticNet,model,0.18,161.3
+COLOMBO DOCKYARD PLC,DOCK.N0000,Capital Goods,128.0,ElasticNet,model,0.18,128.24
+COLOMBO FORT INVESTMENTS PLC,CFI.N0000,Diversified Financials,403.75,ElasticNet,model,0.18,404.49
+COLOMBO INVESTMENT TRUST PLC,CIT.N0000,Diversified Financials,456.75,ElasticNet,model,0.18,457.59
+COLOMBO LAND AND DEVELOPMENT COMPANY PLC,CLND.N0000,Real Estate Management & Development,63.8,ElasticNet,model,0.18,63.92
+COMMERCIAL BANK OF CEYLON PLC,COMB.N0000,Banks,209.25,ElasticNet,model,0.18,209.64
+COMMERCIAL BANK OF CEYLON PLC,COMB.X0000,Banks,192.25,ElasticNet,model,0.18,192.6
+COMMERCIAL CREDIT AND FINANCE PLC,COCR.N0000,Diversified Financials,122.25,ElasticNet,model,0.18,122.48
+COMMERCIAL DEVELOPMENT COMPANY PLC,COMD.N0000,Real Estate Management & Development,323.75,ElasticNet,model,0.18,324.35
+CONVENIENCE FOODS LANKA PLC,SOY.N0000,"Food, Beverage & Tobacco",2578.25,ElasticNet,model,0.18,2583.0
+DANKOTUWA PORCELAIN PLC,DPL.N0000,Consumer Durables & Apparel,16.8,ElasticNet,model,0.18,16.83
+DFCC BANK PLC,DFCC.N0000,Banks,142.5,ElasticNet,model,0.18,142.76
+DIALOG AXIATA PLC,DIAL.N0000,Telecommunication Services,35.0,ElasticNet,model,0.18,35.06
+DIALOG FINANCE PLC,CALF.N0000,Diversified Financials,152.25,ElasticNet,model,0.18,152.53
+DIESEL & MOTOR ENGINEERING PLC,DIMO.N0000,Retailing,1541.5,ElasticNet,model,0.18,1544.34
+DIGITAL MOBILITY SOLUTIONS LANKA PLC,PKME.N0000,Unknown,152.75,ElasticNet,model,0.18,153.03
+DILMAH CEYLON TEA COMPANY PLC,CTEA.N0000,"Food, Beverage & Tobacco",1500.5,ElasticNet,model,0.18,1503.27
+DIPPED PRODUCTS PLC,DIPD.N0000,Material,58.0,ElasticNet,model,0.18,58.11
+DISTILLERIES COMPANY OF SRI LANKA PLC,DIST.N0000,"Food, Beverage & Tobacco",58.8,ElasticNet,model,0.18,58.91
+DOLPHIN HOTELS PLC,STAF.N0000,Consumer Services,47.0,ElasticNet,model,0.18,47.09
+E B CREASY & COMPANY PLC,EBCR.N0000,Capital Goods,50.2,ElasticNet,model,0.18,50.29
+E M L CONSULTANTS PLC,EML.N0000,Unknown,10.5,ElasticNet,model,0.18,10.52
+EAST WEST PROPERTIES PLC,EAST.N0000,Real Estate Management & Development,62.7,ElasticNet,model,0.18,62.82
+EASTERN MERCHANTS PLC,EMER.N0000,Retailing,14.8,ElasticNet,model,0.18,14.83
+EDEN HOTEL LANKA PLC,EDEN.N0000,Consumer Services,11.4,ElasticNet,model,0.18,11.42
+ELPITIYA PLANTATIONS PLC,ELPL.N0000,"Food, Beverage & Tobacco",186.25,ElasticNet,model,0.18,186.59
+EQUITY TWO PLC,ETWO.N0000,Real Estate Management & Development,67.1,ElasticNet,model,0.18,67.22
+Ex-pack Corrugated Cartons PLC,PACK.N0000,Unknown,13.5,ElasticNet,model,0.18,13.52
+EXTERMINATORS PLC,EXT.N0000,Unknown,15.1,ElasticNet,model,0.18,15.13
+FIRST CAPITAL HOLDINGS PLC,CFVF.N0000,Diversified Financials,58.8,ElasticNet,model,0.18,58.91
+First Capital Treasuries PLC,FCT.N0000,Unknown,33.3,ElasticNet,model,0.18,33.36
+GALADARI HOTELS (LANKA) PLC,GHLL.N0000,Consumer Services,17.0,ElasticNet,model,0.18,17.03
+GALLE FACE CAPITAL PARTNERS PLC,WAPO.N0000,Diversified Financials,25.8,ElasticNet,model,0.18,25.85
+GESTETNER OF CEYLON PLC,GEST.N0000,Commercial & Professional Services,311.0,ElasticNet,model,0.18,311.57
+GREENTECH ENERGY PLC,MEL.N0000,Capital Goods,6.7,ElasticNet,model,0.18,6.71
+HAPUGASTENNE PLANTATIONS PLC,HAPU.N0000,"Food, Beverage & Tobacco",57.3,ElasticNet,model,0.18,57.41
+HARISCHANDRA MILLS PLC,HARI.N0000,"Food, Beverage & Tobacco",5001.0,ElasticNet,model,0.18,5010.22
+HATTON NATIONAL BANK PLC,HNB.X0000,Banks,349.5,ElasticNet,model,0.18,350.14
+HATTON NATIONAL BANK PLC,HNB.N0000,Banks,409.5,ElasticNet,model,0.18,410.25
+HATTON PLANTATIONS PLC,HPL.N0000,"Food, Beverage & Tobacco",25.9,ElasticNet,model,0.18,25.95
+HAYCARB PLC,HAYC.N0000,Material,133.5,ElasticNet,model,0.18,133.75
+HAYLEYS FABRIC PLC,MGT.N0000,Consumer Durables & Apparel,31.0,ElasticNet,model,0.18,31.06
+HAYLEYS FIBRE PLC,HEXP.N0000,Consumer Durables & Apparel,116.25,ElasticNet,model,0.18,116.46
+HAYLEYS LEISURE PLC,CONN.N0000,Consumer Services,31.1,ElasticNet,model,0.18,31.16
+HAYLEYS PLC,HAYL.N0000,Capital Goods,231.5,ElasticNet,model,0.18,231.93
+HELA APPAREL HOLDINGS PLC,HELA.N0000,Unknown,2.8,ElasticNet,model,0.18,2.81
+HEMAS HOLDINGS PLC,HHL.N0000,Capital Goods,32.5,ElasticNet,model,0.18,32.56
+HIKKADUWA BEACH RESORT PLC,CITH.N0000,Consumer Services,6.0,ElasticNet,model,0.18,6.01
+HNB FINANCE PLC,HNBF.N0000,Diversified Financials,9.3,ElasticNet,model,0.18,9.32
+HNB FINANCE PLC,HNBF.X0000,Diversified Financials,8.4,ElasticNet,model,0.18,8.42
+HNB LIFE PLC,HASU.N0000,Insurance,143.75,ElasticNet,model,0.18,144.01
+HORANA PLANTATIONS PLC,HOPL.N0000,"Food, Beverage & Tobacco",52.2,ElasticNet,model,0.18,52.3
+HOTEL SIGIRIYA PLC,HSIG.N0000,Consumer Services,75.0,ElasticNet,model,0.18,75.14
+HOUSING DEVELOPMENT FINANCE CORPORATION BANK OF SL,HDFC.N0000,Banks,67.4,ElasticNet,model,0.18,67.52
+hSenid Business Solutions PLC,HBS.N0000,Unknown,25.5,ElasticNet,model,0.18,25.55
+HUNAS HOLDINGS PLC,HUNA.N0000,Consumer Services,18.0,ElasticNet,model,0.18,18.03
+HUNTER & COMPANY PLC,HUNT.N0000,Retailing,1400.0,ElasticNet,model,0.18,1402.58
+HVA FOODS PLC,HVA.N0000,"Food, Beverage & Tobacco",7.4,ElasticNet,model,0.18,7.41
+INDUSTRIAL ASPHALTS (CEYLON) PLC,ASPH.N0000,Material,0.5,ElasticNet,model,0.18,0.5
+INSUREME INSURANCE BROKERS PLC,INME.N0000,Unknown,1797.5,ElasticNet,model,0.18,1800.81
+JANASHAKTHI FINANCE PLC,BFN.N0000,Diversified Financials,39.1,ElasticNet,model,0.18,39.17
+JANASHAKTHI INSURANCE PLC,JINS.N0000,Insurance,50.0,ElasticNet,model,0.18,50.09
+JANASHAKTHI LIMITED,JXG.N0000,Unknown,13.3,ElasticNet,model,0.18,13.32
+JAT HOLDINGS PLC,JAT.N0000,Material,41.5,ElasticNet,model,0.18,41.58
+JETWING SYMPHONY PLC,JETS.N0000,Consumer Services,14.8,ElasticNet,model,0.18,14.83
+JF PACKAGING PLC,JFP.N0000,Unknown,16.6,ElasticNet,model,0.18,16.63
+JOHN KEELLS HOLDINGS PLC,JKH.N0000,Capital Goods,20.4,ElasticNet,model,0.18,20.44
+JOHN KEELLS HOTELS PLC,KHL.N0000,Consumer Services,17.4,ElasticNet,model,0.18,17.43
+JOHN KEELLS PLC,JKL.N0000,Retailing,84.7,ElasticNet,model,0.18,84.86
+KAHAWATTE  PLANTATIONS  PLC,KAHA.N0000,"Food, Beverage & Tobacco",20.1,ElasticNet,model,0.18,20.14
+KAPRUKA HOLDINGS PLC,KPHL.N0000,Unknown,26.8,ElasticNet,model,0.18,26.85
+KEELLS FOOD PRODUCTS PLC,KFP.N0000,"Food, Beverage & Tobacco",168.0,ElasticNet,model,0.18,168.31
+KEGALLE  PLANTATIONS  PLC,KGAL.N0000,"Food, Beverage & Tobacco",164.0,ElasticNet,model,0.18,164.3
+KELANI CABLES PLC,KCAB.N0000,Capital Goods,118.75,ElasticNet,model,0.18,118.97
+KELANI TYRES PLC,TYRE.N0000,Automobiles & Components,88.3,ElasticNet,model,0.18,88.46
+KELANI VALLEY PLANTATIONS PLC,KVAL.N0000,"Food, Beverage & Tobacco",89.8,ElasticNet,model,0.18,89.97
+KERNER HAUS GLOBAL SOLUTIONS PLC,CPRT.N0000,Commercial & Professional Services,40.8,ElasticNet,model,0.18,40.88
+KOTAGALA PLANTATIONS PLC,KOTA.N0000,"Food, Beverage & Tobacco",10.0,ElasticNet,model,0.18,10.02
+L O L C HOLDINGS PLC,LOLC.N0000,Diversified Financials,561.75,ElasticNet,model,0.18,562.79
+L V L ENERGY FUND PLC,LVEF.N0000,Utilities,8.3,ElasticNet,model,0.18,8.32
+LAKE HOUSE PRINTERS & PUBLISHERS PLC,LPRT.N0000,Commercial & Professional Services,718.0,ElasticNet,model,0.18,719.32
+LANKA ALUMINIUM INDUSTRIES PLC,LALU.N0000,Material,44.9,ElasticNet,model,0.18,44.98
+LANKA ASHOK LEYLAND PLC,ASHO.N0000,Capital Goods,3197.25,ElasticNet,model,0.18,3203.14
+LANKA CERAMIC PLC,CERA.N0000,Capital Goods,181.25,ElasticNet,model,0.18,181.58
+LANKA CREDIT AND BUSINESS FINANCE PLC,LCBF.N0000,Unknown,7.7,ElasticNet,model,0.18,7.71
+LANKA IOC PLC,LIOC.N0000,Energy,142.75,ElasticNet,model,0.18,143.01
+LANKA MILK FOODS (CWE) PLC,LMF.N0000,"Food, Beverage & Tobacco",89.7,ElasticNet,model,0.18,89.87
+LANKA REALTY INVESTMENTS PLC,ASCO.N0000,Real Estate Management & Development,46.1,ElasticNet,model,0.18,46.18
+LANKA TILES PLC,TILE.N0000,Capital Goods,46.2,ElasticNet,model,0.18,46.29
+LANKA VENTURES PLC,LVEN.N0000,Diversified Financials,60.1,ElasticNet,model,0.18,60.21
+LANKA WALLTILE PLC,LWL.N0000,Capital Goods,48.9,ElasticNet,model,0.18,48.99
+LANKEM CEYLON PLC,LCEY.N0000,Capital Goods,41.3,ElasticNet,model,0.18,41.38
+LANKEM DEVELOPMENTS PLC,LDEV.N0000,"Food, Beverage & Tobacco",19.6,ElasticNet,model,0.18,19.64
+LAUGFS GAS PLC,LGL.N0000,Energy,60.8,ElasticNet,model,0.18,60.91
+LAUGFS GAS PLC,LGL.X0000,Energy,45.9,ElasticNet,model,0.18,45.98
+LAUGFS POWER PLC,LPL.X0000,Utilities,9.2,ElasticNet,model,0.18,9.22
+LAUGFS POWER PLC,LPL.N0000,Utilities,11.5,ElasticNet,model,0.18,11.52
+LAXAPANA PLC,LITE.N0000,Capital Goods,40.3,ElasticNet,model,0.18,40.37
+LB FINANCE PLC,LFIN.N0000,Diversified Financials,153.5,ElasticNet,model,0.18,153.78
+LEE HEDGES PLC,SHAW.N0000,Real Estate Management & Development,220.75,ElasticNet,model,0.18,221.16
+LION BREWERY (CEYLON) PLC,LION.N0000,"Food, Beverage & Tobacco",1836.25,ElasticNet,model,0.18,1839.64
+LOLC FINANCE PLC,LOFC.N0000,Diversified Financials,5.5,ElasticNet,model,0.18,5.51
+LOLC GENERAL INSURANCE PLC,LGIL.N0000,Unknown,7.8,ElasticNet,model,0.18,7.81
+LOTUS HYDRO POWER PLC,HPFL.N0000,Utilities,14.1,ElasticNet,model,0.18,14.13
+LUMINEX PLC,LUMX.N0000,Unknown,10.4,ElasticNet,model,0.18,10.42
+MADULSIMA  PLANTATIONS  PLC,MADU.N0000,"Food, Beverage & Tobacco",12.3,ElasticNet,model,0.18,12.32
+MAHARAJA FOODS PLC,MFPE.N0000,"Food, Beverage & Tobacco",17.4,ElasticNet,model,0.18,17.43
+MAHAWELI COCONUT PLANTATIONS PLC,MCPL.N0000,"Food, Beverage & Tobacco",52.0,ElasticNet,model,0.18,52.1
+MAHAWELI REACH HOTELS PLC,MRH.N0000,Consumer Services,17.6,ElasticNet,model,0.18,17.63
+MALWATTE VALLEY PLANTATION PLC,MAL.N0000,"Food, Beverage & Tobacco",58.0,ElasticNet,model,0.18,58.11
+MALWATTE VALLEY PLANTATION PLC,MAL.X0000,"Food, Beverage & Tobacco",42.9,ElasticNet,model,0.18,42.98
+MARAWILA  RESORTS  PLC,MARA.N0000,Consumer Services,6.0,ElasticNet,model,0.18,6.01
+MASKELIYA PLANTATIONS PLC,MASK.N0000,"Food, Beverage & Tobacco",71.7,ElasticNet,model,0.18,71.83
+MELSTACORP PLC,MELS.N0000,"Food, Beverage & Tobacco",183.0,ElasticNet,model,0.18,183.34
+MERCANTILE INVESTMENTS AND FINANCE PLC,MERC.N0000,Diversified Financials,29.0,ElasticNet,model,0.18,29.05
+MERCANTILE SHIPPING COMPANY PLC,MSL.N0000,Transportation,200.5,ElasticNet,model,0.18,200.87
+MERCHANT BANK OF SRI LANKA & FINANCE PLC,MBSL.N0000,Diversified Financials,12.8,ElasticNet,model,0.18,12.82
+MILLENNIUM HOUSING DEVELOPERS PLC,MHDL.N0000,Real Estate Management & Development,10.3,ElasticNet,model,0.18,10.32
+MULLER & PHIPPS (CEYLON) PLC,MULL.N0000,Health Care Equipment & Services,2.2,ElasticNet,model,0.18,2.2
+MYLAND DEVELOPMENTS PLC,MDL.N0000,Unknown,26.2,ElasticNet,model,0.18,26.25
+NAMUNUKULA PLANTATIONS PLC,NAMU.N0000,"Food, Beverage & Tobacco",76.5,ElasticNet,model,0.18,76.64
+NATIONAL DEVELOPMENT BANK PLC,NDB.N0000,Banks,112.25,ElasticNet,model,0.18,112.46
+NATIONS TRUST BANK PLC,NTB.X0000,Banks,419.0,ElasticNet,model,0.18,419.77
+NATIONS TRUST BANK PLC,NTB.N0000,Banks,314.75,ElasticNet,model,0.18,315.33
+NAWALOKA HOSPITALS PLC,NHL.N0000,Health Care Equipment & Services,13.8,ElasticNet,model,0.18,13.83
+ODEL PLC,ODEL.N0000,Retailing,12.5,ElasticNet,model,0.18,12.52
+OFFICE EQUIPMENT PLC,OFEQ.N0000,Capital Goods,536.25,ElasticNet,model,0.18,537.24
+ON'ALLY HOLDINGS PLC,ONAL.N0000,Real Estate Management & Development,42.5,ElasticNet,model,0.18,42.58
+OVERSEAS REALTY (CEYLON) PLC,OSEA.N0000,Real Estate Management & Development,47.0,ElasticNet,model,0.18,47.09
+PALM GARDEN HOTELS PLC,PALM.N0000,Consumer Services,58.4,ElasticNet,model,0.18,58.51
+PAN ASIA BANKING CORPORATION PLC,PABC.N0000,Banks,53.6,ElasticNet,model,0.18,53.7
+PANASIAN POWER PLC,PAP.N0000,Utilities,19.7,ElasticNet,model,0.18,19.74
+PARAGON CEYLON PLC,PARA.N0000,Commercial & Professional Services,577.0,ElasticNet,model,0.18,578.06
+PEGASUS HOTELS OF CEYLON PLC,PEG.N0000,Consumer Services,39.5,ElasticNet,model,0.18,39.57
+PEOPLE'S INSURANCE PLC,PINS.N0000,Insurance,30.7,ElasticNet,model,0.18,30.76
+PEOPLE'S LEASING & FINANCE PLC,PLC.N0000,Diversified Financials,23.9,ElasticNet,model,0.18,23.94
+PGP GLASS CEYLON PLC,GLAS.N0000,Material,57.0,ElasticNet,model,0.18,57.11
+PMF FINANCE PLC,PMB.N0000,Diversified Financials,13.2,ElasticNet,model,0.18,13.22
+PRIME LANDS RESIDENCIES PLC,PLR.N0000,Real Estate Management & Development,47.5,ElasticNet,model,0.18,47.59
+PRINTCARE PLC,CARE.N0000,Commercial & Professional Services,49.0,ElasticNet,model,0.18,49.09
+R I L PROPERTY PLC,RIL.N0000,Retailing,27.8,ElasticNet,model,0.18,27.85
+RADIANT GEMS INTERNATIONAL PLC,RGEM.N0000,Consumer Durables & Apparel,151.75,ElasticNet,model,0.18,152.03
+RAIGAM WAYAMBA SALTERNS PLC,RWSL.N0000,"Food, Beverage & Tobacco",21.1,ElasticNet,model,0.18,21.14
+RAMBODA FALLS PLC,RFL.N0000,Consumer Services,35.2,ElasticNet,model,0.18,35.26
+RENUKA AGRI FOODS PLC,RAL.N0000,"Food, Beverage & Tobacco",13.7,ElasticNet,model,0.18,13.73
+RENUKA CITY HOTELS PLC.,RENU.N0000,Consumer Services,850.0,ElasticNet,model,0.18,851.57
+RENUKA FOODS PLC,COCO.X0000,"Food, Beverage & Tobacco",26.4,ElasticNet,model,0.18,26.45
+RENUKA FOODS PLC,COCO.N0000,"Food, Beverage & Tobacco",29.5,ElasticNet,model,0.18,29.55
+RENUKA HOLDINGS PLC,RHL.N0000,Capital Goods,53.0,ElasticNet,model,0.18,53.1
+RENUKA HOLDINGS PLC,RHL.X0000,Capital Goods,40.0,ElasticNet,model,0.18,40.07
+RESUS ENERGY PLC,HPWR.N0000,Utilities,10.1,ElasticNet,model,0.18,10.12
+RICHARD PIERIS AND COMPANY PLC,RICH.N0000,Capital Goods,35.0,ElasticNet,model,0.18,35.06
+RICHARD PIERIS EXPORTS PLC,REXP.N0000,Material,380.0,ElasticNet,model,0.18,380.7
+ROYAL CERAMICS LANKA PLC,RCL.N0000,Capital Goods,47.0,ElasticNet,model,0.18,47.09
+ROYAL PALMS BEACH HOTELS PLC,RPBH.N0000,Consumer Services,56.3,ElasticNet,model,0.18,56.4
+SAMPATH BANK PLC,SAMP.N0000,Banks,148.75,ElasticNet,model,0.18,149.02
+SAMSON INTERNATIONAL PLC,SIL.N0000,Material,490.0,ElasticNet,model,0.18,490.9
+SANASA DEVELOPMENT BANK PLC,SDB.N0000,Banks,57.1,ElasticNet,model,0.18,57.21
+SARVODAYA DEVELOPMENT FINANCE PLC,SDF.N0000,Unknown,39.9,ElasticNet,model,0.18,39.97
+SATHOSA MOTORS PLC,SMOT.N0000,Retailing,1182.75,ElasticNet,model,0.18,1184.93
+SENKADAGALA FINANCE COMPANY PLC,SFCL.N0000,Diversified Financials,451.25,ElasticNet,model,0.18,452.08
+SERENDIB HOTELS PLC,SHOT.X0000,Consumer Services,13.5,ElasticNet,model,0.18,13.52
+SERENDIB HOTELS PLC,SHOT.N0000,Consumer Services,17.7,ElasticNet,model,0.18,17.73
+SERENDIB LAND PLC,SLND.N0000,Real Estate Management & Development,2023.25,ElasticNet,model,0.18,2026.98
+SEYLAN BANK PLC,SEYB.N0000,Banks,103.0,ElasticNet,model,0.18,103.19
+SEYLAN BANK PLC,SEYB.X0000,Banks,72.8,ElasticNet,model,0.18,72.93
+SEYLAN DEVELOPMENTS PLC,CSD.N0000,Real Estate Management & Development,27.3,ElasticNet,model,0.18,27.35
+SIERRA CABLES PLC,SIRA.N0000,Capital Goods,31.1,ElasticNet,model,0.18,31.16
+SIGIRIYA VILLAGE HOTELS PLC,SIGV.N0000,Consumer Services,14.3,ElasticNet,model,0.18,14.33
+SINGER (SRI LANKA) PLC,SINS.N0000,Retailing,86.7,ElasticNet,model,0.18,86.86
+SINGER FINANCE LANKA PLC,SFIN.N0000,Diversified Financials,50.0,ElasticNet,model,0.18,50.09
+SINGHE HOSPITALS PLC,SINH.N0000,Health Care Equipment & Services,23.0,ElasticNet,model,0.18,23.04
+SMB FINANCE PLC,SEMB.N0000,Diversified Financials,0.8,ElasticNet,model,0.18,0.8
+SMB FINANCE PLC,SEMB.X0000,Diversified Financials,0.2,ElasticNet,model,0.18,0.2
+SOFTLOGIC CAPITAL PLC,SCAP.N0000,Insurance,16.0,ElasticNet,model,0.18,16.03
+SOFTLOGIC FINANCE PLC,CRL.N0000,Diversified Financials,7.4,ElasticNet,model,0.18,7.41
+SOFTLOGIC HOLDINGS PLC,SHL.N0000,Capital Goods,16.1,ElasticNet,model,0.18,16.13
+SOFTLOGIC LIFE INSURANCE PLC,AAIC.N0000,Insurance,92.9,ElasticNet,model,0.18,93.07
+SRI LANKA TELECOM PLC,SLTL.N0000,Telecommunication Services,86.1,ElasticNet,model,0.18,86.26
+SUNSHINE HOLDINGS PLC,SUN.N0000,"Food, Beverage & Tobacco",32.2,ElasticNet,model,0.18,32.26
+SWISSTEK (CEYLON) PLC,PARQ.N0000,Material,80.5,ElasticNet,model,0.18,80.65
+TAL LANKA HOTELS PLC,TAJ.N0000,Consumer Services,36.0,ElasticNet,model,0.18,36.07
+TALAWAKELLE TEA ESTATES PLC,TPL.N0000,"Food, Beverage & Tobacco",144.25,ElasticNet,model,0.18,144.52
+TANGERINE BEACH HOTELS PLC,TANG.N0000,Consumer Services,113.5,ElasticNet,model,0.18,113.71
+TEA SMALLHOLDER FACTORIES PLC,TSML.N0000,"Food, Beverage & Tobacco",43.0,ElasticNet,model,0.18,43.08
+TEEJAY LANKA PLC,TJL.N0000,Consumer Durables & Apparel,31.3,ElasticNet,model,0.18,31.36
+TESS AGRO PLC,TESS.X0000,Food & Staples Retailing,1.5,ElasticNet,model,0.18,1.5
+TESS AGRO PLC,TESS.N0000,Food & Staples Retailing,2.1,ElasticNet,model,0.18,2.1
+THE AUTODROME PLC,AUTO.N0000,Retailing,338.5,ElasticNet,model,0.18,339.12
+THE COLOMBO FORT LAND AND BUILDING PLC,CFLB.N0000,Capital Goods,73.9,ElasticNet,model,0.18,74.04
+THE FORTRESS RESORTS PLC,RHTL.N0000,Consumer Services,25.2,ElasticNet,model,0.18,25.25
+THE KANDY HOTELS COMPANY (1938) PLC,KHC.N0000,Consumer Services,15.8,ElasticNet,model,0.18,15.83
+THE KINGSBURY PLC,SERV.N0000,Consumer Services,15.9,ElasticNet,model,0.18,15.93
+THE LANKA HOSPITALS CORPORATION PLC,LHCL.N0000,Health Care Equipment & Services,105.25,ElasticNet,model,0.18,105.44
+THE NUWARA ELIYA HOTELS COMPANY PLC,NEH.N0000,Consumer Services,4508.5,ElasticNet,model,0.18,4516.81
+THREE ACRE FARMS PLC,TAFL.N0000,"Food, Beverage & Tobacco",671.25,ElasticNet,model,0.18,672.49
+TOKYO CEMENT COMPANY (LANKA) PLC,TKYO.N0000,Material,94.5,ElasticNet,model,0.18,94.67
+TOKYO CEMENT COMPANY (LANKA) PLC,TKYO.X0000,Material,76.7,ElasticNet,model,0.18,76.84
+TRANS ASIA HOTELS PLC,TRAN.N0000,Consumer Services,50.0,ElasticNet,model,0.18,50.09
+UB FINANCE PLC,UBF.N0000,Unknown,2.9,ElasticNet,model,0.18,2.91
+UDAPUSSELLAWA  PLANTATIONS PLC,UDPL.N0000,"Food, Beverage & Tobacco",157.25,ElasticNet,model,0.18,157.54
+UNION ASSURANCE PLC,UAL.N0000,Insurance,75.6,ElasticNet,model,0.18,75.74
+UNION BANK OF COLOMBO PLC,UBC.N0000,Banks,13.9,ElasticNet,model,0.18,13.93
+UNION CHEMICALS LANKA PLC,UCAR.N0000,Material,1750.5,ElasticNet,model,0.18,1753.73
+UNITED MOTORS LANKA PLC,UML.N0000,Retailing,33.4,ElasticNet,model,0.18,33.46
+VALLIBEL FINANCE PLC,VFIN.N0000,Diversified Financials,96.5,ElasticNet,model,0.18,96.68
+VALLIBEL ONE PLC,VONE.N0000,Capital Goods,100.5,ElasticNet,model,0.18,100.69
+VALLIBEL POWER ERATHNA PLC,VPEL.N0000,Utilities,15.5,ElasticNet,model,0.18,15.53
+VIDULLANKA PLC,VLL.X0000,Utilities,19.5,ElasticNet,model,0.18,19.54
+VIDULLANKA PLC,VLL.N0000,Utilities,23.3,ElasticNet,model,0.18,23.34
+WASKADUWA BEACH RESORT PLC,CITW.N0000,Consumer Services,1.9,ElasticNet,model,0.18,1.9
+WATAWALA  PLANTATIONS  PLC,WATA.N0000,"Food, Beverage & Tobacco",50.4,ElasticNet,model,0.18,50.49
+WEALTHTRUST SECURITIES PLC,WLTH.N0000,Unknown,13.6,ElasticNet,model,0.18,13.63
+WINDFORCE PLC,WIND.N0000,Utilities,48.4,ElasticNet,model,0.18,48.49
+YORK ARCADE HOLDINGS PLC,YORK.N0000,Real Estate Management & Development,14.7,ElasticNet,model,0.18,14.73
